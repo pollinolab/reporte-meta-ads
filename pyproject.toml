@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reporte-meta-ads"
+version = "0.1.0"
+description = "Reportes HTML de Meta Ads en español para clientes, comparando periodos sin confundir acumulado con ventana."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Carlos Vélez" }]
+keywords = ["meta ads", "facebook ads", "reportes", "marketing", "español"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Spanish",
+  "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.scripts]
+reporte-meta = "reporte_meta.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["reporte_meta*"]
