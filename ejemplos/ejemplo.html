@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reporte Meta Ads · Clínica Demo</title>
+<style>
+:root{--tinta:#1f2328;--suave:#5d6670;--linea:#e4e7eb;--fondo:#f7f8fa;--acento:#2f5bea;
+--bien:#127a3f;--mal:#c0362c}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+color:var(--tinta);background:var(--fondo);line-height:1.5}
+main{max-width:980px;margin:0 auto;padding:40px 24px 64px}
+header{border-bottom:1px solid var(--linea);padding-bottom:20px;margin-bottom:28px}
+.marca{font-size:13px;color:var(--suave);text-transform:uppercase;letter-spacing:.08em}
+h1{font-size:28px;margin:6px 0 4px}
+h2{font-size:18px;margin:36px 0 12px}
+.periodos{color:var(--suave);font-size:14px}
+.resumen{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:18px 22px}
+.resumen li{margin:4px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.kpi{background:#fff;border:1px solid var(--linea);border-radius:12px;padding:14px 16px}
+.kpi .nombre{font-size:13px;color:var(--suave)}
+.kpi .valor{font-size:22px;font-weight:600;margin:2px 0}
+.kpi .antes{font-size:12px;color:var(--suave)}
+.delta{font-size:13px;font-weight:600}
+.delta.bien{color:var(--bien)}.delta.mal{color:var(--mal)}.delta.neutro{color:var(--suave);font-weight:400}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--linea);border-radius:12px;
+overflow:hidden;font-size:14px}
+th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--linea);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{background:#fafbfc;font-weight:600;color:var(--suave);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+tr:last-child td{border-bottom:none}
+.grafica{width:100%;height:auto;background:#fff;border:1px solid var(--linea);border-radius:12px;padding:10px}
+.grafica .etq{font-size:12px;fill:var(--tinta)}
+.grafica .valor{font-size:12px;fill:var(--suave)}
+.grafica .barra{fill:var(--acento)}
+footer{margin-top:40px;font-size:12px;color:var(--suave)}
+@media print{body{background:#fff}main{padding:0}.kpi,table,.resumen,.grafica{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="marca">Mi Agencia</div>
+<h1>Clínica Demo</h1>
+<div class="periodos">Periodo: 01/11/2026 al 30/11/2026 (30 días)<br>Comparado con: 02/10/2026 al 31/10/2026 (30 días)</div>
+</header>
+
+<h2>En resumen</h2>
+<ul class="resumen"><li>Se invirtieron $983,00 y se consiguieron 158 resultados ($6,22 por resultado).</li><li>Frente al periodo anterior hubo 17,9% más resultados.</li><li>El costo por resultado bajó 8,5%.</li><li>La campaña más eficiente fue «Valoración gratis - Mensajes», con un costo por resultado de $4,39.</li><li>La campaña «Reconocimiento de marca» gastó $85,30 sin generar resultados; vale la pena revisarla.</li></ul>
+
+<h2>Indicadores de la cuenta</h2>
+<div class="kpis"><div class="kpi"><div class="nombre">Inversión</div><div class="valor">$983,00</div><span class="delta neutro">▲ 7,9%</span><div class="antes">Antes: $911,25</div></div><div class="kpi"><div class="nombre">Resultados</div><div class="valor">158</div><span class="delta bien">▲ 17,9%</span><div class="antes">Antes: 134</div></div><div class="kpi"><div class="nombre">Costo por resultado</div><div class="valor">$6,22</div><span class="delta bien">▼ 8,5%</span><div class="antes">Antes: $6,80</div></div><div class="kpi"><div class="nombre">Impresiones</div><div class="valor">191.070</div><span class="delta bien">▲ 49,5%</span><div class="antes">Antes: 127.800</div></div><div class="kpi"><div class="nombre">Alcance</div><div class="valor">64.200</div><span class="delta bien">▲ 54,7%</span><div class="antes">Antes: 41.500</div></div><div class="kpi"><div class="nombre">Frecuencia</div><div class="valor">2,98</div><span class="delta neutro">▼ 3,4%</span><div class="antes">Antes: 3,08</div></div><div class="kpi"><div class="nombre">Clics en el enlace</div><div class="valor">2.782</div><span class="delta bien">▲ 18,4%</span><div class="antes">Antes: 2.349</div></div><div class="kpi"><div class="nombre">CTR (enlace)</div><div class="valor">1,46%</div><span class="delta mal">▼ 20,8%</span><div class="antes">Antes: 1,84%</div></div><div class="kpi"><div class="nombre">CPC (enlace)</div><div class="valor">$0,35</div><span class="delta bien">▼ 8,9%</span><div class="antes">Antes: $0,39</div></div><div class="kpi"><div class="nombre">CPM</div><div class="valor">$5,14</div><span class="delta bien">▼ 27,8%</span><div class="antes">Antes: $7,13</div></div><div class="kpi"><div class="nombre">Clic a resultado</div><div class="valor">5,68%</div><span class="delta mal">▼ 0,4%</span><div class="antes">Antes: 5,70%</div></div></div>
+
+<h2>Inversión por campaña</h2>
+<svg viewBox="0 0 810 146" class="grafica" role="img" aria-label="Inversión por campaña"><text x="220" y="22" text-anchor="end" class="etq">Valoración gratis - Mensajes</text><rect x="230" y="6" width="360.0" height="22" rx="4" class="barra"/><text x="598.0" y="22" class="valor">$412,50 · 94 res.</text><text x="220" y="56" text-anchor="end" class="etq">Botox promo - Formulario</text><rect x="230" y="40" width="318.7" height="22" rx="4" class="barra"/><text x="556.7" y="56" class="valor">$365,20 · 41 res.</text><text x="220" y="90" text-anchor="end" class="etq">Remarketing visitantes web</text><rect x="230" y="74" width="104.7" height="22" rx="4" class="barra"/><text x="342.7" y="90" class="valor">$120,00 · 23 res.</text><text x="220" y="124" text-anchor="end" class="etq">Reconocimiento de marca</text><rect x="230" y="108" width="74.4" height="22" rx="4" class="barra"/><text x="312.4" y="124" class="valor">$85,30 · 0 res.</text></svg>
+
+<h2>Detalle por campaña</h2>
+<table>
+<thead><tr><th>Campaña</th><th>Inversión</th><th>Resultados</th><th>Costo/res.</th><th>Cambio costo/res.</th><th>CTR</th><th>CPC</th></tr></thead>
+<tbody><tr><td>Valoración gratis - Mensajes</td><td>$412,50</td><td>94</td><td>$4,39</td><td><span class="delta bien">▼ 15,1%</span></td><td>2,07%</td><td>$0,34</td></tr><tr><td>Botox promo - Formulario</td><td>$365,20</td><td>41</td><td>$8,91</td><td><span class="delta bien">▼ 16,0%</span></td><td>1,78%</td><td>$0,42</td></tr><tr><td>Remarketing visitantes web</td><td>$120,00</td><td>23</td><td>$5,22</td><td><span class="delta bien">▼ 10,2%</span></td><td>2,28%</td><td>$0,23</td></tr><tr><td>Reconocimiento de marca</td><td>$85,30</td><td>0</td><td>–</td><td><span class="delta neutro">nueva</span></td><td>0,31%</td><td>$0,45</td></tr></tbody>
+</table>
+
+<footer>
+<p>Valores en USD. Las variaciones comparan dos ventanas de la misma duración, no datos acumulados.
+Los resultados dependen de la configuración de atribución de la cuenta en Meta.</p>
+
+<p>Generado el 03/12/2026 con reporte-meta-ads.</p>
+</footer>
+</main></body>
+</html>
